@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS parking_db;
+USE parking_db;
+
+CREATE TABLE IF NOT EXISTS automjetet (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    targa VARCHAR(20) NOT NULL,
+    lloji VARCHAR(30) NOT NULL,
+    hyrja DATETIME NOT NULL,
+    dalja DATETIME NULL,
+    cmimi DOUBLE DEFAULT 0.0
+);
